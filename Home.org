@@ -58,3 +58,20 @@
 | <y>  | f  | yank fullpath |
 | <y>  | d  | yank directory |
 | <d>  | d  | yank to delete register |
+
+** expansion symbols
+| Symbol | Replacement |
+|%b|      buffer number|
+|%B|      buffer name|
+|%f|      fullpath|
+|%n|      name|
+|%N|      name (no extension)|
+|%e|      extension|
+|%d|      directory|
+|%t|      type (opgroup)|
+|%k|      kind (file type)|
+|%:%|     nav pid|
+|%:!|     the pid of the last !cmd|
+|$:?|     the exit status of the last !cmd|
+|%o:<var>| opgroup variable|
+
